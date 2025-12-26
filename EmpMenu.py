@@ -1,0 +1,12 @@
+def menu():
+    print("_"*50)
+    print("\t \tEMPLOYEE INFORMATION SYSTEM")
+    print("_"*50)
+    print("\t \t1. Add New Employee")
+    print("\t \t2. Delete Employee")
+    print("\t \t3. Update Employee")
+    print("\t \t4. View Employee Details")
+    print("\t \t5. View All Employee Details")
+    print("\t \t6. Search Employee Details")
+    print("\t \t7. Exit")
+    print("_"*50)
